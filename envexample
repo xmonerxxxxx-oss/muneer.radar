@@ -1,0 +1,17 @@
+# ============================================================
+# ⚙️ Muneer AI Radar - Environment Variables Example
+# انسخ الملف ده وسميه .env وحط فيه بياناتك الحقيقية
+# ============================================================
+
+# --- Groq API Keys (ممكن تحط 3 مفاتيح للتدوير التلقائي) ---
+GROQ_API_KEY_1=gsk_your_first_key_here
+GROQ_API_KEY_2=gsk_your_second_key_here
+GROQ_API_KEY_3=gsk_your_third_key_here
+
+# --- Gemini API (احتياطي لو Groq فشل كله) ---
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# --- WhatsApp (Evolution Exchange) ---
+WHATSAPP_SERVER_URL=http://localhost:8080
+WHATSAPP_API_KEY=your_evolution_api_key_here
+WHATSAPP_INSTANCE=your_instance_name_here

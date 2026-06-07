@@ -1,0 +1,11 @@
+python-dotenv
+customtkinter
+groq
+pillow
+pygetwindow
+keyboard
+mss
+pyautogui
+requests
+opencv-python
+numpy
